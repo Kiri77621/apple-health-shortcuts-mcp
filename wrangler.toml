@@ -5,7 +5,7 @@ compatibility_date = "2026-07-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "apple-health-shortcuts"
-database_id = "4ec31a15-e744-4823-8504-29256f202ce6"
+database_id = "3bbb60b7-d879-49a8-8fc5-b87322cc2682"
 
 [vars]
 HEALTH_TIME_ZONE = "Asia/Shanghai"
